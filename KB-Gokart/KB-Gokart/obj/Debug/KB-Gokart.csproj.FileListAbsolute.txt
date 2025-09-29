@@ -1,0 +1,8 @@
+H:\Asztalfej\KB-Gokart\KB-Gokart\bin\Debug\KB-Gokart.exe.config
+H:\Asztalfej\KB-Gokart\KB-Gokart\bin\Debug\KB-Gokart.exe
+H:\Asztalfej\KB-Gokart\KB-Gokart\bin\Debug\KB-Gokart.pdb
+H:\Asztalfej\KB-Gokart\KB-Gokart\obj\Debug\KB-Gokart.csproj.AssemblyReference.cache
+H:\Asztalfej\KB-Gokart\KB-Gokart\obj\Debug\KB-Gokart.csproj.CoreCompileInputs.cache
+H:\Asztalfej\KB-Gokart\KB-Gokart\obj\Debug\KB-Gokart.exe
+H:\Asztalfej\KB-Gokart\KB-Gokart\obj\Debug\KB-Gokart.pdb
+H:\Asztalfej\KB-Gokart\KB-Gokart\obj\Debug\KB-Gokart.exe.config
